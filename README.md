@@ -17,12 +17,14 @@ We build solutions across nutrition technology, education and business digitaliz
 
 ## Product portfolio
 
+Explore the product case studies for screenshots, product experiences and engineering context.
+
 | Product | Industry | Status | Explore |
 | --- | --- | --- | --- |
-| **Makelty** | NutritionTech / HealthTech · B2B & B2C | **Production** | [Website](https://makelty.tn/) · [Google Play](https://play.google.com/store/apps/details?id=com.nibrasoftnet.liftandeat) |
-| **TNFood** | Restaurant technology / SaaS | **Production** | [Website](https://tnfood.tn/) |
+| **Makelty** | NutritionTech / HealthTech · B2B & B2C | **Production** | [Website](https://makelty.tn/) · [Google Play](https://play.google.com/store/apps/details?id=com.nibrasoftnet.liftandeat) · [Showcase](showcases/makelty/README.md) |
+| **TNFood** | Restaurant technology / SaaS | **Production** | [Website](https://tnfood.tn/) · [Showcase](showcases/tnfood/README.md) |
 | **HOlearn** | EdTech / AI-assisted learning | **MVP · Deployed** | [Web app](https://holearn-full.vercel.app/) · [Showcase](https://github.com/JHAMDI1/holearn-showcase) |
-| **Masrouf (Gestion de dépenses)** | Personal finance / Web application | **Production** | [Web app](https://gestion-depences.vercel.app/) |
+| **Masrouf (Gestion de dépenses)** | Personal finance / Web application | **Production** | [Web app](https://gestion-depences.vercel.app/) · [Showcase](showcases/masrouf/README.md) |
 
 ### Makelty — Connected nutrition platform
 
@@ -34,13 +36,13 @@ Makelty brings together a mobile application for individuals and a professional 
 
 **Engineering:** React Native · Expo · Next.js · TypeScript · Convex · SQLite · Clerk · AI integration
 
-**[Discover Makelty](https://makelty.tn/)** | **[Download on Google Play](https://play.google.com/store/apps/details?id=com.nibrasoftnet.liftandeat)**
+**[Discover Makelty](https://makelty.tn/)** | **[Download on Google Play](https://play.google.com/store/apps/details?id=com.nibrasoftnet.liftandeat)** | **[Visual showcase](showcases/makelty/README.md)**
 
 ### TNFood — Digital solutions for restaurants
 
 TNFood is a restaurant digitalization platform designed for the Tunisian market, bringing together digital QR menus, order management and business analytics.
 
-**[Visit TNFood](https://tnfood.tn/)**
+**[Visit TNFood](https://tnfood.tn/)** | **[Product showcase](showcases/tnfood/README.md)**
 
 ### HOlearn — Intelligent learning platform
 
@@ -60,7 +62,7 @@ A web application for managing everyday personal finances, including income and 
 
 **Engineering:** Next.js · TypeScript · Convex · Clerk
 
-**[Explore Masrouf](https://gestion-depences.vercel.app/)**
+**[Explore Masrouf](https://gestion-depences.vercel.app/)** | **[Product showcase](showcases/masrouf/README.md)**
 
 ## Technical expertise
 
