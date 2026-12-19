@@ -4,6 +4,10 @@
 
 [Explore TNFood](https://tnfood.tn/) · [HO Intelligence](https://hointelligence.tn/) · [Portfolio](../../README.md)
 
+![TNFood public landing page introducing restaurant digitalization and QR menus](assets/landing-page.webp)
+
+*Public [landing page](https://tnfood.tn/), captured on 19 December 2026. Cropped to the product introduction.*
+
 ## The product
 
 TNFood is a restaurant digitalization platform designed for Tunisian restaurants. It presents digital menus, order management and business analytics in a connected experience.
