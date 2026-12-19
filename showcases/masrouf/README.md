@@ -6,6 +6,10 @@
 
 [Open Masrouf](https://gestion-depences.vercel.app/) · [Portfolio](../../README.md)
 
+![Masrouf public landing page introducing expenses, statistics and savings goals](assets/landing-page.webp)
+
+*Public [landing page](https://gestion-depences.vercel.app/fr), captured on 19 December 2026.*
+
 ## Product experience
 
 Masrouf helps individuals organize everyday personal finances. The product supports a French and Arabic experience, including right-to-left layouts.

@@ -4,6 +4,10 @@
 
 [Official website](https://makelty.tn/) · [Android app on Google Play](https://play.google.com/store/apps/details?id=com.nibrasoftnet.liftandeat) · [HO Intelligence](https://hointelligence.tn/) · [Portfolio](../../README.md)
 
+![Makelty public landing page with the introduction and mobile app preview](assets/landing-page.webp)
+
+*Public [landing page](https://makelty.tn/en), captured on 19 December 2026.*
+
 ## Product experience
 
 Makelty connects a nutrition tracking mobile experience with tools for nutrition professionals. It is designed with multilingual experiences and Tunisian eating habits in mind.
